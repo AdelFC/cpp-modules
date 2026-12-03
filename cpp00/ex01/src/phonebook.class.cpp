@@ -82,7 +82,7 @@ void	PhoneBook::ADD(void)
 
 	std::cout << "Enter first name: ";
 	std::getline(std::cin, input);
-	while (!checkName(input))
+	while (!std::cin.eof() && !checkName(input))
 	{
 		std::cout << "Enter first name: ";
 		std::getline(std::cin, input);
@@ -91,7 +91,7 @@ void	PhoneBook::ADD(void)
 
 	std::cout << "Enter last name: ";
 	std::getline(std::cin, input);
-	while (!checkName(input))
+	while (!std::cin.eof() && !checkName(input))
 	{
 		std::cout << "Enter last name: ";
 		std::getline(std::cin, input);
@@ -100,7 +100,7 @@ void	PhoneBook::ADD(void)
 
 	std::cout << "Enter nickname: ";
 	std::getline(std::cin, input);
-	while (!checkName(input))
+	while (!std::cin.eof() && !checkName(input))
 	{
 		std::cout << "Enter nickname: ";
 		std::getline(std::cin, input);
@@ -109,7 +109,7 @@ void	PhoneBook::ADD(void)
 
 	std::cout << "Enter phone number: ";
 	std::getline(std::cin, input);
-	while (!checkNumber(input))
+	while (!std::cin.eof() && !checkNumber(input))
 	{
 		std::cout << "Enter phone number: ";
 		std::getline(std::cin, input);
@@ -118,7 +118,7 @@ void	PhoneBook::ADD(void)
 
 	std::cout << "Enter darkest secret: ";
 	std::getline(std::cin, input);
-	while (!checkSecret(input))
+	while (!std::cin.eof() && !checkSecret(input))
 	{
 		std::cout << "Enter darkest secret: ";
 		std::getline(std::cin, input);

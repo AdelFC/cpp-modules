@@ -23,7 +23,8 @@ int	main(void)
 	{
 		std::cout << "Enter command: ADD / SEARCH / EXIT" << std::endl;
 		std::cout << " > ";
-		std::getline(std::cin, command);
+		if (!std::getline(std::cin, command))
+			break;
 
 		if (command == "EXIT")
 		{
